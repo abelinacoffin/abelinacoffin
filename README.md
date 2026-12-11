@@ -14,7 +14,7 @@
 
 ### 🚀 About Me
 
-I am a first-year **Electrical and Electronics Engineering** student at **Yalova University** with a strong passion for **Research & Development (R&D)**, software engineering, and bridging the gap between code and hardware.
+I am a **Electrical and Electronics Engineering** student at **Yalova University** with a strong passion for **Research & Development (R&D)**, software engineering, and bridging the gap between code and hardware.
 
 - 🔭 Currently focusing on **Python** automation, **Java (OOP)** software architecture, and **Digital Logic Design**.
 - 🛠️ Upcoming work includes circuit simulations and signal/data modeling using **MATLAB** and **Tinkercad**.
