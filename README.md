@@ -1,8 +1,6 @@
-## Hi there 👋
+<div align="center">
 
-<!--<div align="center">
-
- Hi there, I'm Elif Ceyhan 👋
+# Hi there, I'm Elif Ceyhan 👋
 
 **Electrical & Electronics Engineering Student | Software & R&D Enthusiast**
 
@@ -56,3 +54,5 @@ I am a first-year **Electrical and Electronics Engineering** student at **Yalova
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abelinacoffin&show_icons=true&theme=radical&hide_border=true&bg_color=1A1025&title_color=B76E79&icon_color=9D4EDD&text_color=E0D7EC)
 
 *"Building reliable systems where software logic meets hardware reality."*
+
+</div>
